@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Load Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ရိုးရှင်းသော Load Calculator</h1>
+    
+    <div class="calculator">
+        <div class="input-group">
+            <label for="item1_load">ပစ္စည်း ၁ Load (Watts):</label>
+            <input type="number" id="item1_load" placeholder="ဥပမာ: 100">
+        </div>
+        
+        <div class="input-group">
+            <label for="item2_load">ပစ္စည်း ၂ Load (Watts):</label>
+            <input type="number" id="item2_load" placeholder="ဥပမာ: 50">
+        </div>
+        
+        <button id="calculateButton">စုစုပေါင်း တွက်ရန်</button>
+        
+        <h2>စုစုပေါင်း Load: <span id="totalLoad">0</span> Watts</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
